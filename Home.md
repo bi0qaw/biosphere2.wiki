@@ -1,1 +1,1 @@
-### Welcome to the biosphere2 wiki!
+### Welcome to the Biosphere2 wiki!
