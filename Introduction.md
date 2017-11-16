@@ -11,3 +11,5 @@ show happy villager at {_bigcircle::*} #do something with your locations
 The result looks like this:
 
 ![](https://i.imgur.com/jaZK9KS.png)
+
+The goal of Biosphere2 is to make the creation and transformation expressions both powerful and easy to use.
