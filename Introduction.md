@@ -12,4 +12,4 @@ The result looks like this:
 
 ![](https://i.imgur.com/jaZK9KS.png)
 
-The goal of Biosphere2 is to make the creation and transformation expressions both powerful and easy to use.
+The goal of Biosphere2 is to provide convenient expressions for the creation and transformation step. What you then do with your final list of locations/vectors is up to you.
