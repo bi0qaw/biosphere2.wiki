@@ -1,5 +1,3 @@
-# Introduction to Biosphere2
-
 There are two types of expressions in Biosphere2:
 * Expressions that create new locations/vectors
 * Expressions that transform locations/vectors
