@@ -1,5 +1,5 @@
 ## List of Shapes
-[Circle](Shapes#Circle)
+* [Circle](#Circle)
 * [Cube](Cube)
 * [Cube Outline](CubeOutline)
 * [Helix](HelixOutline)
