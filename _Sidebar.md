@@ -1,3 +1,10 @@
 # Shapes
 * [Circle](Circle)
+* [Cube](Cube)
+* [Cube Outline](CubeOutline)
+* [Helix](Helix)
 * [Line](Line)
+* [Polygon](Polygon)
+* [Polygon Outline](PolygonOutline)
+* [Random Sphere](RandomSphere)
+* [Sphere](Sphere)
