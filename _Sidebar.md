@@ -8,3 +8,11 @@
 * [Polygon Outline](PolygonOutline)
 * [Random Sphere](RandomSphere)
 * [Sphere](Sphere)
+# Operations
+* [Link All](LinkAll)
+* [Midpoint](Midpoint)
+* [Move](Move)
+* [Offset](Offset)
+* [Reflect](Reflect)
+* [Rotate](Rotate)
+* [Scale](Scale)
