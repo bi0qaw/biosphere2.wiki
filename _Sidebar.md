@@ -1,4 +1,3 @@
-# Pages
-## Shapes
-* Circle
+# Shapes
+* [Circle](Circle)
 * Line
