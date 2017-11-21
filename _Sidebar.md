@@ -11,6 +11,7 @@
 * [Sphere](Sphere)
 
 <h2><a href="Operations">Operations</a></h2>
+
 * [Link All](LinkAll)
 * [Midpoint](Midpoint)
 * [Move](Move)
@@ -18,3 +19,8 @@
 * [Reflect](Reflect)
 * [Rotate](Rotate)
 * [Scale](Scale)
+
+<h2><a href="Frame">Frame</a></h2>
+
+<h2><a href="Examples">Examples</a></h2>
+
