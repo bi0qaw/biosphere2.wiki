@@ -1,5 +1,5 @@
 ## List of Operations
-* [Link All](#link all)
+* [Link All](#link-all)
 * [Midpoint](#midpoint)
 * [Move](#move)
 * [Offset](#offset)
