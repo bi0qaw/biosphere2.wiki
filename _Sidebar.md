@@ -1,4 +1,5 @@
-[Shapes](Shapes)
+<h2><a href="Shapes">Shapes</a></h2>
+
 * [Circle](Circle)
 * [Cube](Cube)
 * [Cube Outline](CubeOutline)
