@@ -1,11 +1,11 @@
 ## List of Operations
-* [Link All](LinkAll)
-* [Midpoint](Midpoint)
-* [Move](Move)
-* [Offset](Offset)
-* [Reflect](Reflect)
-* [Rotate](Rotate)
-* [Scale](Scale)
+* [Link All](#linkall)
+* [Midpoint](#midpoint)
+* [Move](#move)
+* [Offset](#offset)
+* [Reflect](#reflect)
+* [Rotate](#rotate)
+* [Scale](#scale)
 
 ***
 
