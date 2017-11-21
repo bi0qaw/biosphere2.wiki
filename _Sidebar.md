@@ -5,6 +5,6 @@
 * [Helix](Helix)
 * [Line](Line)
 * [Polygon](Polygon)
-* [Polygon Outline](PolygonOutline)
+* [Polygon Outline](PolygonOutline)
 * [Random Sphere](RandomSphere)
 * [Sphere](Sphere)
