@@ -9,7 +9,8 @@
 * [Polygon Outline](PolygonOutline)
 * [Random Sphere](RandomSphere)
 * [Sphere](Sphere)
-# Operations
+
+<h2><a href="Operations">Operations</a></h2>
 * [Link All](LinkAll)
 * [Midpoint](Midpoint)
 * [Move](Move)
