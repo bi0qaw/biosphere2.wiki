@@ -1,3 +1,3 @@
->!# Shapes
->!* [Circle](Circle)
->!* [Line](Line)
+# Shapes
+* [Circle](Circle)
+* [Line](Line)
