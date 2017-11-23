@@ -1,7 +1,7 @@
-## Vector Syntax
+## Vectors
 `vectors %vectors% linked with density %number%`
 
-## Location Syntax
+## Locations
 `%locations% linked with density %number%`
 
 Links all locations or vectors with lines. This expression is best used in combination with the [polygon](Polygon) shape to make some nice star-type shapes. The final expression will look like this:
