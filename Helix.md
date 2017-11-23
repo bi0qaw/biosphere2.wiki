@@ -1,6 +1,6 @@
-### Vector Syntax
+### Vectors
 `helix with radius %number%, height %number%, step %number% and density %number%`
-### Location Syntax
+### Locations
 `helix at %location% with radius %number%, height %number%, step %number% and density %number%`
 
 ![](https://i.imgur.com/OoLM13C.png)
