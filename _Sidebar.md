@@ -4,7 +4,7 @@
 
 * [Circle](Circle)
 * [Cube](Cube)
-* [Cube Outline](CubeOutline)
+* [Cube Outline](Cube-Outline)
 * [Helix](Helix)
 * [Line](Line)
 * [Polygon](Polygon)
