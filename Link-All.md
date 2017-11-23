@@ -3,3 +3,5 @@
 
 ## Location Syntax
 `%locations% linked with density %number%`
+
+Links all locations or vectors with lines.
