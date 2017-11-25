@@ -15,7 +15,7 @@
 
 Rotates a list of locations or vectors around an axis by an angle in degree. 
 
-## Table showing the effect of the axis vector on the rotation
+## Effect of the axis vector on the rotation
 
 Rotation|Direction Vector
 ---|---
