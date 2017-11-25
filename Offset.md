@@ -1,9 +1,11 @@
 ## Vectors
+
 ```
 vectors %vectors% offset by %vectors%
 ```
 
-## Locations
+## Locations
+
 ```
 %locations% offset by %vectors%
 ```
