@@ -18,6 +18,7 @@
 * [Midpoint](Midpoint)
 * [Move](Move)
 * [Offset](Offset)
+* [Path](Path)
 * [Reflect](Reflect)
 * [Rotate](Rotate)
 * [Scale](Scale)
