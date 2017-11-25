@@ -14,7 +14,7 @@ Reflects locations or vectors in another location or vector.
 
 ***
 
-## Table showing effect of the direction vector on reflection
+## Effect of the direction vector on reflection
 
 Transformation|Direction Vector
 ---|---
