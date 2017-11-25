@@ -1,1 +1,1 @@
-Use the navigation list on the right site to brows through the different categories.
+Use the navigation list on the right site to browse through the different categories.
