@@ -1,4 +1,4 @@
-## Vectors
+## Vectors
 ```
 vector %vectors% path with density %number%
 ```
