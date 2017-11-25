@@ -17,7 +17,7 @@ All the magic happens in lines 3 and 5. In line 3 we grab the frame of the playe
 
 ![](https://i.imgur.com/lDHaMOm.png)
 
-You can see that the circle is still in the "*horizontal*" XZ-plane but the whole coordinate system is rotated. This is basically everything you have to know about frames.
+You can see that the circle is still in the "*horizontal*" XZ-plane but the whole coordinate system is rotated.
 
 ***
 
