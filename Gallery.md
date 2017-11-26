@@ -37,7 +37,7 @@ Color changes depending on the yaw of the player
 Simple star shape. You can change the amount of vertices with the integer parameter.
 ![](https://i.imgur.com/GVH5yxy.png)
 
-### `/star2 <integer>`
+### `/star-2 <integer>`
 Makes a star with more connections than `/star`. You can change the amount of vertices with the integer parameter.
 ![](https://i.imgur.com/HeYX1JY.png)
 
