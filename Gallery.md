@@ -6,13 +6,15 @@ To stop all effects type: `/stopeffect`
 ***
 
 ### Rainbow Lines
-
+`/rainbow-lines`
 ![](https://i.imgur.com/bdAKOhH.gif)
 
 ### Rainbow Halo
+`/rainbow-halo`
 Halo follows the rotation of the player's head
 ![](https://i.imgur.com/TaRaCc9.gif)
 
 ### Rainbow Yaw Helix
+`/rainbow-yaw-helix` 
 Color changes depending on the yaw of the player
 ![](https://i.imgur.com/SZv5iRz.gif)
