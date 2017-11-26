@@ -4,13 +4,13 @@ To stop all effects type: `/stopeffect`
 ***
 ### `/color-circles`
 Shows circles with random colors. Could be used for a teleportation effect.
-![](https://i.imgur.com/84fy6AT.gif)
+![](https://thumbs.gfycat.com/DapperFluidGrouper-size_restricted.gif)
 
 ### `/line-circle`
 ![](https://i.imgur.com/mVRaWEb.png)
 
 ### `/line-circle-2`
-![](https://i.imgur.com/pa2kGdq.gif)
+![](https://thumbs.gfycat.com/GreenBriefChrysomelid-size_restricted.gif)
 
 ### `/line-vortex`
 ![](https://i.imgur.com/ihfkadD.png)
@@ -20,18 +20,18 @@ Shows circles with random colors. Could be used for a teleportation effect.
 
 ### `/miniblock-halo <integer>`
 Note: This is a quite advanced example. You can choose the amount of miniblocks with the integer parameter.
-![](https://i.imgur.com/MC0rGeA.gif)
+![](https://thumbs.gfycat.com/QuerulousDirectDolphin-size_restricted.gif)
 
 ### `/rainbow-lines`
-![](https://i.imgur.com/bdAKOhH.gif)
+![](https://thumbs.gfycat.com/WelcomeImmenseBluegill-size_restricted.gif)
 
 ### `/rainbow-halo`
 Halo follows the rotation of the player's head
-![](https://i.imgur.com/TaRaCc9.gif)
+![](https://thumbs.gfycat.com/TenseNippyAardwolf-size_restricted.gif)
 
 ### `/rainbow-yaw-helix` 
 Color changes depending on the yaw of the player
-![](https://i.imgur.com/VQWiNZu.gif)
+![](https://thumbs.gfycat.com/DearSlimyAntbear-size_restricted.gif)
 
 ### `/star <integer>`
 Simple star shape. You can change the amount of vertices with the integer parameter.
