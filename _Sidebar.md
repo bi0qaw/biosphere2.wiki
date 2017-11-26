@@ -1,3 +1,5 @@
+<h2><a href="Gallery">Gallery</a></h2>
+
 <h2><a href="Shapes">Shapes</a></h2>
 
 * [Circle](Circle)
@@ -24,6 +26,4 @@
 <h2><a href="Coordinates">Coordinates</a></h2>
 
 <h2><a href="Frame">Frame</a></h2>
-
-<h2><a href="Examples">Examples</a></h2>
 
