@@ -9,6 +9,9 @@ Shows circles with random colors. Could be used for a teleportation effect.
 ### `/line-circle`
 ![](https://i.imgur.com/mVRaWEb.png)
 
+### `/line-circle-2`
+![](https://i.imgur.com/pa2kGdq.gif)
+
 ### `/line-vortex`
 ![](https://i.imgur.com/ihfkadD.png)
 
