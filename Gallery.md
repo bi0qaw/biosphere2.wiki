@@ -31,7 +31,7 @@ Halo follows the rotation of the player's head
 
 ### `/rainbow-yaw-helix` 
 Color changes depending on the yaw of the player
-![](https://i.imgur.com/SZv5iRz.gif)
+![](https://i.imgur.com/VQWiNZu.gif)
 
 ### `/star <integer>`
 Simple star shape. You can change the amount of vertices with the integer parameter.
