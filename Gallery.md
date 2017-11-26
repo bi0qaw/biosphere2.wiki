@@ -1,3 +1,10 @@
+A script with all the examples can be found [here](https://github.com/bi0qaw/biosphere2/blob/master/scripts/gallery.sk).
+To show an effect call `/<effect name>`. Replace all whitespaces with "-" in the command and only use lowercase letters. Example: `/rainbow-lines` will show the *Rainbow Lines* effect.
+
+To stop all effects type: `/stopeffect`
+
+***
+
 ### Rainbow Lines
 
 ![](https://i.imgur.com/bdAKOhH.gif)
