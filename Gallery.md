@@ -6,6 +6,18 @@ To stop all effects type: `/stopeffect`
 Shows circles with random colors. Could be used for a teleportation effect.
 ![](https://i.imgur.com/84fy6AT.gif)
 
+### `/line-circle`
+![](https://i.imgur.com/mVRaWEb.png)
+
+### `/line-vortex`
+![](https://i.imgur.com/ihfkadD.png)
+
+### `/line-vortex-2`
+![](https://i.imgur.com/vWTy7y7.png)
+
+### `/miniblock-halo <integer>`
+Note: This is a quite advanced example. You can choose the amount of miniblocks with the integer parameter.
+![](https://i.imgur.com/MC0rGeA.gif)
 
 ### `/rainbow-lines`
 ![](https://i.imgur.com/bdAKOhH.gif)
