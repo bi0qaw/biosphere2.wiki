@@ -1,5 +1,3 @@
-# Gallery
-
 -|-|-
 ---|---|---
 Rainbow Lines | Rainbow Halo | Rainbow Yaw Helix
