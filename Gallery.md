@@ -20,6 +20,7 @@ Shows circles with random colors. Could be used for a teleportation effect.
 
 ### `/miniblock-halo <integer>`
 Note: This is a quite advanced example. You can choose the amount of miniblocks with the integer parameter.
+
 ![](https://thumbs.gfycat.com/QuerulousDirectDolphin-size_restricted.gif)
 
 ### `/rainbow-lines`
