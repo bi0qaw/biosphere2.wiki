@@ -2,6 +2,8 @@
 
 <h2><a href="Shapes">Shapes</a></h2>
 
+* [Box](Box)
+* [Box Outline](Box-Outline)
 * [Circle](Circle)
 * [Cube](Cube)
 * [Cube Outline](Cube-Outline)
